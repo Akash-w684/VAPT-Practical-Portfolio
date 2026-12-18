@@ -111,3 +111,26 @@ This documentation is for educational purposes. All practical activities were pe
 - [DNSDumpster](https://dnsdumpster.com/)
 - [Shodan](https://www.shodan.io/)
 - [Nmap Documentation](https://nmap.org/book/man.html)
+
+## Practical Evidence
+
+### 1. WHOIS Lookup
+![WHOIS Lookup](Screenshots/1.WHOIS-Lookup.png)
+
+### 2. DNS TXT Record
+![DNS TXT Record](Screenshots/2.DNS-TXT-Record.png)
+
+### 3. DNSDumpster Overview
+![DNSDumpster Overview](Screenshots/3.DNSdumpster-Overview.png)
+
+### 4. DNSDumpster Subdomains
+![DNSDumpster Subdomains](Screenshots/4.DNSdumpster-Subdomains.png)
+
+### 5. DNSDumpster DNS Map
+![DNSDumpster DNS Map](Screenshots/5.DNSdumpster-DNS-map.png)
+
+### 6. Shodan Apache Search
+![Shodan Apache Search](Screenshots/6.Shodan-Apache-Search.png)
+
+### 7. Shodan Nginx Search
+![Shodan Nginx Search](Screenshots/7.Shodan-Nginx-Search.png)
