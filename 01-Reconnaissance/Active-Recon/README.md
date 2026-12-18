@@ -256,3 +256,20 @@ Evidence categories:
 **Status:** Completed
 
 **Disclaimer:** All practical activities were conducted within the authorized TryHackMe training environment.
+
+## Practical Evidence
+
+### 1. Ping Results
+![Ping Results](Screenshots/01-Ping-Results.png)
+
+### 2. Telnet Connection
+![Telnet Connection](Screenshots/02-Telnet-Connection.png)
+
+### 3. HTTP Server Banner
+![HTTP Server Banner](Screenshots/03-HTTP-Server-Banner.png)
+
+### 4. Netcat Connection
+![Netcat Connection](Screenshots/04-Netcat-Connection.png)
+
+### 5. FTP Service Banner
+![FTP Service Banner](Screenshots/05-FTP-Service-Banner.png)
