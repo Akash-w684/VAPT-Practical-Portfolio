@@ -87,13 +87,13 @@ Each practical writeup aims to include:
 
 | Area | Status |
 |---|---|
-| Reconnaissance | In Progress |
-| Vulnerability Assessment | In Progress |
-| Web Application VAPT | In Progress |
-| Network Penetration Testing | In Progress |
-| Exploitation | In Progress |
-| Privilege Escalation | In Progress |
-| Full Penetration Testing | In Progress |
+| 01 – Reconnaissance | ✅ Completed |
+| 02 – Vulnerability Assessment | ✅ Completed |
+| 03 - Web Application VAPT | In Progress |
+| 04 - Network Penetration Testing | In Progress |
+| 05 - Exploitation | In Progress |
+| 06 - Privilege Escalation | In Progress |
+| 07 - Full Penetration Testing | In Progress |
 
 ---
 
